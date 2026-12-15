@@ -1,0 +1,30 @@
+/* "Lock screen": New Year phone lock screen full of automatic job notifications. Night navy, fireworks, AMBS gold. */
+#frame { font-family: Inter, sans-serif, var(--emoji); color: #fff; overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(255,216,77,.55) 0 2px, transparent 3px),
+    radial-gradient(circle at 86% 12%, rgba(255,120,160,.5) 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 70%, rgba(120,200,255,.45) 0 2px, transparent 3px),
+    linear-gradient(180deg, #070b1f 0%, #12205a 60%, #2152e0 130%); }
+#frame::before { display: none; }
+.fw { position: absolute; border-radius: 50%; background: repeating-conic-gradient(var(--c) 0 3deg, transparent 3deg 18deg);
+  -webkit-mask: radial-gradient(circle, transparent 28%, #000 30%, #000 62%, transparent 64%); opacity: .8; }
+.k { position: absolute; left: 0; right: 0; text-align: center; font-size: 13px; font-weight: 900; letter-spacing: .22em; color: #ffd84d; }
+h1 { position: absolute; left: 0; right: 0; margin: 0; text-align: center; font-size: 38px; font-weight: 900; letter-spacing: -.03em; line-height: 1.04; }
+h1 em { font-style: normal; color: #ffd84d; }
+.ph { position: absolute; left: 50%; width: 270px; margin-left: -135px; border-radius: 40px; background: #0b0f22; padding: 8px; box-shadow: 0 0 0 2px #2b3566, 0 24px 50px rgba(0,0,0,.5); }
+.scr { position: relative; height: 100%; border-radius: 33px; overflow: hidden; padding: 0 10px;
+  background: radial-gradient(circle at 70% 20%, #ff7a59 0, transparent 40%), radial-gradient(circle at 20% 80%, #2152e0 0, transparent 50%), #1b1440; }
+.isl { width: 78px; height: 22px; border-radius: 12px; background: #000; margin: 9px auto 0; }
+.dt { text-align: center; margin-top: 10px; font-size: 12px; font-weight: 700; opacity: .9; }
+.tm { text-align: center; font-size: 58px; font-weight: 800; letter-spacing: -.03em; line-height: 1; margin: 2px 0 12px; }
+.nt { display: flex; gap: 8px; align-items: flex-start; background: rgba(255,255,255,.82); color: #111; border-radius: 15px; padding: 8px 9px; margin-bottom: 6px; backdrop-filter: blur(8px); }
+.nt .ic { flex: none; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 14px; background: #2152e0; }
+.nt div { flex: 1; font-size: 10.5px; line-height: 1.3; }
+.nt b { display: flex; justify-content: space-between; font-size: 10.5px; } .nt b small { font-weight: 500; color: #666; }
+.side { position: absolute; font-size: 14px; font-weight: 800; line-height: 1.25; }
+.side span { display: block; font-size: 30px; }
+.cta { position: absolute; left: 24px; right: 24px; border-radius: 16px; background: #ffd84d; color: #10173a; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.cta b { font-size: 16px; line-height: 1.2; } .cta b span { display: block; font-size: 12.5px; font-weight: 600; color: #2b335f; }
+.cta .t { flex: none; padding: 8px 12px; border-radius: 10px; background: #10173a; color: #fff; font-weight: 900; font-size: 15px; }
+.foot { position: absolute; left: 24px; right: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 800; color: #dfe6ff; }
+.foot img { height: 30px; background: #fff; padding: 4px 8px; border-radius: 8px; }
